@@ -1,4 +1,3 @@
-`text
 # Praktikum Operasi Matriks
 
 - Nama : [RAMA ARDIYANTO]
