@@ -1,13 +1,26 @@
-# rama I.2610797
+`text
+# Praktikum Operasi Matriks
 
-Latihan operasi matriks menggunakan PHP.
+- Nama : [RAMA ARDIYANTO]
+- NIM  : [I.2610797]
 
-## Jawaban
-- jumlah.php: penjumlahan matriks Toko A + B + C. Toko C memakai data contoh karena soal tidak menentukan nilainya.
-- kali.php: perkalian matriks penjualan dengan harga. Hasil: Rp114.000, Rp119.000, Rp102.000.
-- transpose.php: transpose nilai dan rata-rata tiap mapel.
-- determinan.php: fungsi determinan matriks 2 x 2 dengan rumus ad - bc.
+## 1. Penjumlahan (jumlah.php)
+Data yang dipakai: [tambahkan toko C,Jumlahkan A+B+C]
 
-File PHP yang diberikan sebelum perubahan disimpan di folder file-asli.
+Keluaran:
+[tempel hasil dari terminal atau screenshot]
 
-Jalankan setiap file dengan PHP CLI, misalnya `php kali.php`.
+Penjelasan singkat (2-3 kalimat): [apa yang dilakukan kodenya]
+
+## 2. Perkalian (kali.php)
+[hitung pendapatan 3 toko = penjualan x harga]
+
+## 3. Transpose (transpose.php)
+[tampilkan rata rata tiap mapel]
+
+## 4. Determinan (determinan.php)
+[buat fungsi determinan 2x2(a*d-b*c]
+
+## Kendala
+[]
+`
